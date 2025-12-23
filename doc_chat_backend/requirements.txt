@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+python-multipart
+pypdf
+langchain-text-splitters
+chromadb
+langchain-ollama
+langchain-chroma
+streamlit
+requests
+python-docx
+pandas
+openpyxl
+duckduckgo-search
+langchain-community
+langchain

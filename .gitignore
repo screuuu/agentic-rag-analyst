@@ -1,0 +1,25 @@
+# --- Python Basics ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Virtual Environments ---
+venv/
+env/
+.env_folder/
+tfenv/
+
+# --- Environment Variables ---
+.env
+
+# --- Project Specific ---
+uploads/
+chroma_db/
+
+# --- IDE Settings ---
+.vscode/
+.idea/
+
+# --- Mac OS Junk ---
+.DS_Store
